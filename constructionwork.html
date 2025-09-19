@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engineering Services</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    body {font-family: Arial, sans-serif; background:#f9f9f9;}
+    .hero {
+      background: url("https://img.freepik.com/free-photo/construction-workers-having-meeting-site_23-2148899444.jpg") no-repeat center/cover;
+      height: 100vh; display:flex; align-items:center; justify-content:center; text-align:center;
+      color:#fff; background-attachment:fixed;
+    }
+    .hero h1 {font-size:3rem; font-weight:bold; text-shadow:2px 2px 6px #000;}
+    .section-title {font-weight:bold; text-align:center; margin-bottom:40px;}
+    .service-card {
+      border-radius:15px; background:#fff; padding:25px; text-align:center;
+      transition:0.3s; height:100%;
+    }
+    .service-card:hover {transform:translateY(-8px); box-shadow:0 6px 18px rgba(0,0,0,0.2);}
+    .service-card i {font-size:40px; margin-bottom:15px; color: #ff0033;}
+    .process-box {margin-bottom:20px;}
+    .cta {background: #ff0033; color:#fff; padding:60px 20px; text-align:center;width:500px;margin-left: 30%;}
+    .cta button {padding:12px 30px; font-size:18px;}
+
+
+    /* --- Testimonial Section --- */
+    .testimonial-section {
+      position: relative;
+    }
+    .diamond-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 120px);
+      gap: 20px;
+      transform: rotate(45deg);
+    }
+    .diamond img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 12px;
+      transform: rotate(-45deg);
+      transition: transform 0.5s ease-in-out;
+      border: 4px solid #fff;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+    .diamond img:hover {
+      transform: rotate(-45deg) scale(1.2);
+    }
+    .testimonial-card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      animation: fadeInUp 1s ease;
+      margin-top: 190px;
+    }
+    .testimonial-card p {
+      font-size: 1.1rem;
+      font-style: italic;
+      color: #444;
+    }
+    .testimonial-card h6 {
+      margin-top: 15px;
+      font-weight: bold;
+      color: #0077b6;
+    }
+    @keyframes fadeInUp {
+      from {opacity:0; transform: translateY(20px);}
+      to {opacity:1; transform: translateY(0);}
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+      .diamond-gallery {grid-template-columns: repeat(2, 80px);}
+      .diamond img {width:80px; height:80px;}
+    }
+  </style>
+</head>
+<body>
+    
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top" data-aos-duration="1000">
+    <div class="container-fluid">
+      <!-- Logo -->
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="https://air-bender-lyart.vercel.app/assets/airbender_logo.png" alt="Logo">
+        <span class="ms-2 fw-bold text-danger">AIR BENDER</span>
+      </a>
+  
+      <!-- Mobile Toggle -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+  
+      <!-- Menu -->
+      <div class="collapse navbar-collapse" id="mainNav" style="height: 80px;" >
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link fw-bold" style="color: black;font-size: 18px;" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link fw-bold" style="color: black;font-size: 18px;" href="about.html">About us</a></li>
+          <li class="nav-item"><a class="nav-link fw-bold" style="color: black;font-size: 18px;" href="service.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link fw-bold" style="color: black;font-size: 18px;" href="contact.html">Contact</a></li>
+        </ul>
+        <button class="consult-btn">Consulting Now</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" data-aos="fade-in">
+    <div>
+      <h1>Complete MEP & Civil Solutions</h1>
+      <p class="lead">Mechanical | Electrical | Plumbing | HVAC | Civil</p>
+      <a href="#services" class="btn btn-danger px-4 py-2 rounded-pill mt-3">Explore Services</a>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="container py-5" id="services">
+    <h2 class="section-title" data-aos="zoom-in">Our Core Services</h2>
+    <div class="row g-4">
+      <!-- Mechanical -->
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="service-card h-100">
+          <i class="fa-solid fa-cogs"></i>
+          <h4>Mechanical Works</h4>
+          <p>Installation & maintenance of industrial machinery, pump systems, and precision fabrication.</p>
+        </div>
+      </div>
+      <!-- Electrical -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="service-card h-100">
+          <i class="fa-solid fa-bolt"></i>
+          <h4>Electrical Services</h4>
+          <p>Power systems, wiring, panel boards, lighting, and energy-efficient electrical solutions.</p>
+        </div>
+      </div>
+      <!-- Plumbing -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+        <div class="service-card h-100">
+          <i class="fa-solid fa-faucet-drip"></i>
+          <h4>Plumbing</h4>
+          <p>Water supply systems, drainage, pipeline setup, and sanitary fitting installations.</p>
+        </div>
+      </div>
+      <!-- HVAC -->
+      <div class="col-md-6" data-aos="fade-right">
+        <div class="service-card h-100">
+          <i class="fa-solid fa-fan"></i>
+          <h4>HVAC Systems</h4>
+          <p>Air conditioning, ventilation, refrigeration, and centralized chiller systems for commercial and residential spaces.</p>
+        </div>
+      </div>
+      <!-- Civil -->
+      <div class="col-md-6" data-aos="fade-left">
+        <div class="service-card h-100">
+          <i class="fa-solid fa-building"></i>
+          <h4>Civil Works</h4>
+          <p>Building construction, renovation, structural design, and turnkey infrastructure solutions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Process -->
+  <section class="container py-5">
+    <h2 class="section-title" data-aos="fade-up">Our Work Process</h2>
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <div class="process-box" data-aos="fade-right">
+          <h5><i class="fa-solid fa-lightbulb text-danger"></i> Planning</h5>
+          <p>We study requirements and design the best strategy for your project.</p>
+        </div>
+        <div class="process-box" data-aos="fade-right" data-aos-delay="200">
+          <h5><i class="fa-solid fa-helmet-safety text-danger"></i> Execution</h5>
+          <p>Our expert team implements the project with safety and precision.</p>
+        </div>
+        <div class="process-box" data-aos="fade-right" data-aos-delay="400">
+          <h5><i class="fa-solid fa-clipboard-check text-danger"></i> Delivery</h5>
+          <p>On-time delivery with complete quality checks and support.</p>
+        </div>
+      </div>
+      <div class="col-md-6 text-center" data-aos="fade-left">
+        <img src="https://img.freepik.com/free-photo/construction-engineers-meeting-site_23-2148899447.jpg" class="img-fluid rounded" alt="Process">
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonial-section py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title mb-5">What Our Clients Say</h2>
+      <div class="row align-items-center">
+        <!-- Left Side: Diamond Images -->
+        <div class="col-md-6 d-flex justify-content-center mb-4 mb-md-0">
+          <div class="diamond-gallery">
+            <div class="diamond"><img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client 1"></div>
+            <div class="diamond"><img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Client 2"></div>
+            <div class="diamond"><img src="https://randomuser.me/api/portraits/women/47.jpg" alt="Client 3"></div>
+            <div class="diamond"><img src="https://randomuser.me/api/portraits/men/48.jpg" alt="Client 4"></div>
+          </div>
+        </div>
+        <!-- Right Side: Auto Sliding Testimonials -->
+        <div class="col-md-6">
+          <div id="clientTestimonials" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="testimonial-card">
+                  <p>"They handled both electrical and plumbing in our office building seamlessly. Truly reliable."</p>
+                  <h6>- Anitha R</h6>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="testimonial-card">
+                  <p>"Professional HVAC installation for our factory. Excellent work from planning to delivery."</p>
+                  <h6>- Naveen Kumar</h6>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="testimonial-card">
+                  <p>"Civil and mechanical works completed on time. Highly recommended team."</p>
+                  <h6>- Meera S</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="cta">
+    <h2>Ready to Build With Us?</h2>
+    <p>Contact us today to get end-to-end Mechanical, Electrical, Plumbing, HVAC, and Civil solutions.</p>
+  <a href="contact.html"> <button class="btn btn-light rounded-pill">Contact Us</button></a> 
+  </section>
+
+  <!-- Footer -->
+    <!-- Footer -->
+    <footer data-aos="fade-up">
+      <div class="container footer-top">
+        <div class="row g-4">
+          
+          <!-- Quick Links -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-title">Quick Links</h5>
+            <div class="footer-links">
+              <a href="#">Home</a>
+              <a href="#">About Us</a>
+              <a href="#">Services</a>
+              <a href="#">Project</a>
+              <a href="#">Contact</a>
+            </div>
+          </div>
+  
+          <!-- Company -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-title">Company</h5>
+            <div class="footer-links">
+              <a href="#">About Company</a>
+              <a href="#">World Wide Clients</a>
+              <a href="#">Happy People’s</a>
+              <a href="#">Winning Awards</a>
+              <a href="#">Company Statics</a>
+            </div>
+          </div>
+  
+          <!-- Contact Us -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-title">Contact Us</h5>
+            <div class="contact-info">
+              <p>Bridging the gap between vision and reality, one circuit, pipe, and duct at a time</p>
+              <p><i class="fa fa-phone"></i> +91 95975 00808|+91 95975 00808</p>
+              <p><i class="fa fa-envelope"></i> hvac.prasanna@gmail.com</p>
+              <p><i class="fa fa-map-marker-alt"></i> kumbakonam</p>
+            </div>
+          </div>
+  
+          <!-- Instagram -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-title">Follow Instagram</h5>
+            <div class="instagram-gallery">
+              <img src="https://picsum.photos/80?1" alt="">
+              <img src="https://picsum.photos/80?2" alt="">
+              <img src="https://picsum.photos/80?3" alt="">
+              <img src="https://picsum.photos/80?4" alt="">
+              <img src="https://picsum.photos/80?5" alt="">
+              <img src="https://picsum.photos/80?6" alt="">
+            </div>
+          </div>
+  
+        </div>
+      </div>
+  
+      <!-- Scroll to Top -->
+      <button id="scrollTopBtn"><i class="fa fa-chevron-up"></i></button>
+  
+      <!-- Bottom -->
+      <div class="footer-bottom">
+        <div class="container">
+          <!-- Social Icons -->
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+          <p>Copyright © <a href="#">Air Bender</a> 2023 | All rights reserved | Designed by prasanthini</p>
+        </div>
+      </div>
+    </footer>
+<!-- // footer topscroll -->
+<script>
+
+  document.getElementById("scrollTopBtn").addEventListener("click", function () {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>AOS.init();</script>
+</body>
+</html>
